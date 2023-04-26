@@ -29,4 +29,7 @@
     const words = 'the sky is blue';
     const result = reverseWords(words)
     console.log('result', result);
+    // 参考学习网址
+    // https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/substring
+    // https://zhuanlan.zhihu.com/p/476177150
 ```
